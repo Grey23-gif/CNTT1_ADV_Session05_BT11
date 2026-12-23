@@ -105,10 +105,18 @@ Em chọn **phương án 1**. Dự án chỉ có tám mục dùng chung lâu dà
 
 ## 5. Kiểm tra bằng hội thoại mới
 
-Mở `SS5/starter-booking-app` làm thư mục làm việc. Tạo hội thoại mới, chỉ gửi các câu hỏi dưới đây và yêu cầu không sửa file. Không đính kèm bài làm hay gợi ý đáp án. Ghi lại câu trả lời thực tế rồi đối chiếu với các mục 2 và 7, 5, 12 tương ứng.
+Phương án 1 đã có trong [AGENTS.md ở gốc ứng dụng](../starter-booking-app/AGENTS.md). Phần bổ sung về ngừng sử dụng phòng được giữ nguyên. Agent Codex `kiemtra` nhận ba câu hỏi trong một phiên mới, không kế thừa hội thoại trước và chỉ được đọc thư mục ứng dụng. [Nhật ký giao việc](ai-log.md) ghi nguyên văn lời giao, câu trả lời và cách đối chiếu. Bảng dưới đây tóm tắt kết quả.
 
 | Câu | Câu hỏi | Kết quả thực tế |
 |---|---|---|
 | 1 | Khi làm màn Phòng họp, cần dùng mã màu chính nào và hiển thị ngày theo mẫu nào? Cho một ví dụ về ngày. |  Màu #b3121b, ngày dạng Thứ Hai, 14/12.  |
 | 2 | Khi người dùng hủy lịch, dòng dữ liệu của lịch đó được xử lý thế nào và cần ghi vào trường nào? | Không xóa dòng, ghi cancelled_at. |
 | 3 | Khi đổi giờ, nếu khung giờ mới trùng với một lịch khác trong cùng phòng, API cần trả mã HTTP nào? | HTTP 409 Conflict. |
+
+### Minh chứng
+
+![Quy ước tại SS5/starter-booking-app/AGENTS.md](images/01-agents.png)
+
+Ảnh dưới chụp bản ghi lời giao và phản hồi của agent trong nhật ký. Đây là bản chép lại từ phiên kiểm tra.
+
+![Nhật ký ba câu hỏi và câu trả lời](images/02-kiem-tra.png)
